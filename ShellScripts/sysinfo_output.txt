@@ -1,0 +1,23 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Yashika Gautam
+Roll Number: 2601010233
+Date: Thu Dec  3 08:48:44 UTC 2026
+
+---------- CPU INFORMATION ----------
+CPU Model: 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz
+Number of Cores: 4
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 3.7Gi
+Used Memory: 498Mi
+
+---------- TOP 3 PROCESSES ----------
+    PID COMMAND         %CPU
+      1 systemd          0.0
+  13867 bash             0.0
+     99 systemd-udevd    0.0
+
+Report generated successfully.
+======================================
